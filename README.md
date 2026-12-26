@@ -1,2 +1,2 @@
 # Smartband_Medical
-Berisikan projek membuat aplikasi yang terhubung dengan smartband untuk monitoring kesehatan dan skrinning awal
+Project ini bertujuan untuk membuat aplikasi pemantauan kesehatan wanita yang terhubung dengan hardware berupa smartband medical yang akang mengukur pH, suhu, dan laju aliran pada keringat dan indikator lain seperti suhu tubuh, denyut nadi, serta sensor gerak. Untuk detail alat dan tujuan dijelaskan lebih lengkap di [Smart Ecosystem for Reproductive Awareness.md](Reference/Smart Ecosystem for Reproductive Awareness.md) 
